@@ -33,7 +33,7 @@ const PHONE_COLORS: Record<string, { bg: string; icon: string }> = {
 };
 
 const CLAY_SCROLLED =
-  "top-3 left-3 right-3 rounded-2xl bg-white shadow-clay md:top-3 md:left-3 md:right-3 lg:left-6 lg:right-6 md:rounded-full";
+  "top-12 left-3 right-3 rounded-2xl bg-white shadow-clay md:top-12 md:left-3 md:right-3 lg:left-6 lg:right-6 md:rounded-full";
 
 const links = [
   { label: "Anniversaire",       href: "/anniversaire",       hover: "hover:text-lk-purple", active: "text-lk-purple", softBg: "#F5EEFF" },
@@ -79,7 +79,7 @@ export default function Navbar() {
     PHONE_COLORS["/"];
 
   const navClass = `fixed z-50 transition-[top,left,right,border-radius,box-shadow,background-color] duration-300 ${
-    scrolled ? CLAY_SCROLLED : "top-0 left-0 right-0 bg-white"
+    scrolled ? CLAY_SCROLLED : "top-9 left-0 right-0 bg-white"
   }`;
 
   const phoneIcon = (size: number) => (
